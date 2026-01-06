@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>English → French Flashcards (B2–C1)</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+h1 { text-align: center; }
+p.instructions {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+.card { perspective: 1000px; }
+.card-inner {
+    position: relative;
+    min-height: 230px;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+.card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+.card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.front { border-left: 6px solid #0078d4; }
+.back {
+    transform: rotateY(180deg);
+    border-left: 6px solid #28a745;
+}
+.label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 8px;
+}
+.text {
+    font-size: 16px;
+    line-height: 1.4;
+}
+.focus {
+    margin-top: 10px;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<h1>English → French Flashcards (B2–C1)</h1>
+<p class="instructions">Click a card to flip it. Focus on structure, not word-for-word translation.</p>
+
+<div class="container">
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">When I accepted my current position, I was coming out of a period of professional uncertainty during which I had held several temporary contracts.</div>
+      <div class="focus">Past tenses + relative clause</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Lorsque j’ai accepté mon poste actuel, je sortais d’une période d’incertitude professionnelle au cours de laquelle j’avais enchaîné plusieurs contrats temporaires.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">The tasks I was assigned gradually went beyond the scope of the position for which I had been recruited.</div>
+      <div class="focus">Imperfect + relative clause</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Les tâches que l’on me confiait dépassaient progressivement le cadre du poste pour lequel j’avais été recruté.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">If the situation were to continue, I would consider requesting an adjustment to my responsibilities.</div>
+      <div class="focus">Conditional – hypothesis</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Si la situation devait se prolonger, j’envisagerais de demander un réajustement de mes responsabilités.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">It is essential that employees be able to express their concerns, as long as this is done in a spirit of collaboration.</div>
+      <div class="focus">Subjunctive + concession</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Il est essentiel que les employés puissent exprimer leurs préoccupations, pourvu que cela se fasse dans un esprit de collaboration.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">When the organization announced a major restructuring, few people expected the changes to be implemented so quickly.</div>
+      <div class="focus">Past tense + expectation</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Lorsque l’organisation a annoncé une restructuration majeure, peu de gens s’attendaient à ce que les changements soient mis en œuvre aussi rapidement.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">If the teams concerned had been involved, the transition would undoubtedly have proceeded more smoothly.</div>
+      <div class="focus">Past conditional</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Si les équipes concernées avaient été impliquées, la transition se serait sans doute déroulée de manière plus harmonieuse.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">Many colleagues, whose expertise was nevertheless recognized, felt that their experience was no longer being taken into account.</div>
+      <div class="focus">Relative pronoun: whose / dont</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">De nombreux collègues, dont l’expertise était pourtant reconnue, avaient le sentiment que leur expérience n’était plus prise en compte.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">For this type of transformation to be accepted, it is essential that employees feel they are being listened to.</div>
+      <div class="focus">Subjunctive – perception</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Pour que ce type de transformation soit accepté, il est essentiel que les employés aient l’impression d’être écoutés.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">This approach, which I adopted early in my career, allowed me to gain solid experience, but it was not without consequences.</div>
+      <div class="focus">Relative + past tenses</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Cette approche, que j’avais adoptée dès le début de ma carrière, m’a permis d’acquérir une solide expérience, mais elle n’était pas sans conséquences.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">Although I tried to maintain the same level of commitment, it became clear that this pace was not sustainable.</div>
+      <div class="focus">Subjunctive after bien que</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Bien que j’aie essayé de maintenir le même niveau d’engagement, il est devenu évident que ce rythme n’était pas viable.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">If organizations wish to maintain a high level of performance, they should also ensure that employees’ well-being is preserved.</div>
+      <div class="focus">Conditional + subjunctive</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Si les organisations souhaitent maintenir un haut niveau de performance, elles doivent également veiller à ce que le bien-être des employés soit préservé.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('flipped')">
+  <div class="card-inner">
+    <div class="card-face front">
+      <div class="label">English</div>
+      <div class="text">Environments in which employees feel respected and supported are often those that achieve the best results.</div>
+      <div class="focus">Complex relative clause</div>
+    </div>
+    <div class="card-face back">
+      <div class="label">French</div>
+      <div class="text">Les environnements dans lesquels les employés se sentent respectés et soutenus sont souvent ceux qui obtiennent les meilleurs résultats.</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+</body>
+</html>
